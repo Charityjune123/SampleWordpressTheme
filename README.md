@@ -1,0 +1,2 @@
+# SampleWordpressTheme
+My first try
